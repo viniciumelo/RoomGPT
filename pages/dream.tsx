@@ -102,29 +102,18 @@ const Home: NextPage = () => {
   return (
     <div className="flex max-w-6xl mx-auto flex-col items-center justify-center py-2 min-h-screen">
       <Head>
-        <title>RoomGPT</title>
+        <title>MinhaCasaMinhaVideGPT</title>
       </Head>
       <Header />
       <main className="flex flex-1 w-full flex-col items-center justify-center text-center px-4 mt-4 sm:mb-0 mb-8">
-        <a
-          href="https://dub.sh/hassan-newsletter"
-          target="_blank"
-          rel="noreferrer"
-          className="border border-gray-700 rounded-2xl py-2 px-4 text-gray-400 text-sm my-6 duration-300 ease-in-out hover:text-gray-300 transition"
-        >
-          <span className="font-semibold">Subscribe to my newsletter</span> to
-          learn how I built roomGPT
-        </a>
+        
         <h1 className="mx-auto max-w-4xl font-display text-4xl font-bold tracking-normal text-slate-100 sm:text-6xl mb-5">
-          Generate your <span className="text-blue-600">dream</span> room
+          Minha <span className="text-blue-600">Casa</span> minha vida
         </h1>
         <p className="text-gray-400">
-          <span className="font-bold text-gray-300">Note:</span> We're
-          temporarily{" "}
+          <span className="font-bold text-gray-300">Nota:</span> Devido ao a falta de verba do governo as reformas serao apenas em NFT
           <span className="font-bold text-gray-300">
-            limiting generations to 3 per day
-          </span>{" "}
-          because of high traffic.
+          </span>
         </p>
         <ResizablePanel>
           <AnimatePresence mode="wait">
@@ -140,7 +129,7 @@ const Home: NextPage = () => {
                         alt="1 icon"
                       />
                       <p className="text-left font-medium">
-                        Choose your room theme.
+                        Escolha seu tema.
                       </p>
                     </div>
                     <DropDown
@@ -159,7 +148,7 @@ const Home: NextPage = () => {
                         alt="1 icon"
                       />
                       <p className="text-left font-medium">
-                        Choose your room type.
+                        Escolha o tipo de comodo.
                       </p>
                     </div>
                     <DropDown
@@ -178,7 +167,7 @@ const Home: NextPage = () => {
                         alt="1 icon"
                       />
                       <p className="text-left font-medium">
-                        Upload a picture of your room.
+                        Upload da foto do seu comodo.
                       </p>
                     </div>
                   </div>
@@ -220,7 +209,7 @@ const Home: NextPage = () => {
               {restoredImage && originalPhoto && !sideBySide && (
                 <div className="flex sm:space-x-4 sm:flex-row flex-col">
                   <div>
-                    <h2 className="mb-1 font-medium text-lg">Original Room</h2>
+                    <h2 className="mb-1 font-medium text-lg">Antes</h2>
                     <Image
                       alt="original photo"
                       src={originalPhoto}
@@ -230,7 +219,7 @@ const Home: NextPage = () => {
                     />
                   </div>
                   <div className="sm:mt-0 mt-8">
-                    <h2 className="mb-1 font-medium text-lg">Generated Room</h2>
+                    <h2 className="mb-1 font-medium text-lg">Depois</h2>
                     <a href={restoredImage} target="_blank" rel="noreferrer">
                       <Image
                         alt="restored photo"
